@@ -3,15 +3,15 @@ import { Outlet } from "react-router";
 import { Footer } from "./Footer";
 
 export default function Layout() {
-	return (
-		<>
-			<Header />
+  return (
+    <>
+      <Header />
 
-			<main className="app">
-				<Outlet />
-			</main>
+      <main className="app">
+        <Outlet />
+      </main>
 
-			<Footer />
-		</>
-	);
+      <Footer />
+    </>
+  );
 }

@@ -1,28 +1,39 @@
-import Themes from "../components/ui/Themes";
+import { Link } from "react-router";
+import { Avatar, AvatarImage, AvatarFallback } from "../components/ui/avatar";
+import { Users } from "lucide-react";
+
+const imgPlaceholder = "";
 
 export function Header() {
-	return (
-		<header className="header">
-			<h1 className="header__title">Deck Builder PvZ</h1>
+  return (
+    <header className="flex w-full items-center justify-between gap-2 pt-2">
+      <h1 className="text-3xl lg:text-[2.5rem]">
+        Deck Builder Plant's Vs. Zombies
+      </h1>
 
-			<nav className="header__nav">
-				<ul className="header__menu">
-					<li className="header__item">Home</li>
-					<li className="header__item">Decks</li>
-					<li className="header__item">Plants</li>
-					<li className="header__item">About</li>
-				</ul>
-			</nav>
+      <nav>
+        <ul className="flex gap-2">
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/decks">Decks</Link>
+          </li>
+          <li>
+            <Link to="/almanac">Almanac</Link>
+          </li>
+          <li>
+            <Link to="/about">About</Link>
+          </li>
+        </ul>
+      </nav>
 
-			<section className="header__config">
-				<Themes />
-
-				<div className="header__separator">|</div>
-
-				<button className="header__user">
-					Dave Doidão
-				</button>
-			</section>
-		</header>
-	);
+      <Avatar>
+        <AvatarImage src={imgPlaceholder} />
+        <AvatarFallback>
+          <Users size={20} />
+        </AvatarFallback>
+      </Avatar>
+    </header>
+  );
 }

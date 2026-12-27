@@ -1,6 +1,7 @@
 # Deck Builder Plant's Vs. Zombies
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=TypeScript&logoColor=white)
+
 ![React](https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=React&logoColor=black)
 
 **Deck Builder PvZ** is a web-based deck editor and plant catalog for the Plant's Vs. Zombies franchise. Create custom seed-slot loadouts, filter plants by cost or attributes, and organize setups across official games and mods.
@@ -9,7 +10,13 @@ To avoid having dozens of duplicate versions for each plant, the catalog follows
 
 ## Screenshots
 
+JSON:
+
 ![Screeshot](./docs/images/screenshot.png)
+
+Web-site:
+
+![Screeshot Two](./docs/images/screenshot-two.png)
 
 ## Useful Links
 

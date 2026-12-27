@@ -1,17 +1,12 @@
-import Copyright from "../components/Copyright";
+import { Copyright } from "@/components/common/Copyright";
+import { currentYear } from "@/utils/dates";
+
+const author = "José Nícollas Silva de Souza";
 
 export function Footer() {
-	return (
-		<footer className="footer">
-			<h2 className="footer__title">Deck Builder PvZ</h2>
-
-			<Copyright />
-
-			<ul className="footer__list">
-				<li className="footer__item">Termos</li>
-				<li className="footer__item footer__item--disc">Privacidade</li>
-				<li className="footer__item footer__item--disc">Contato</li>
-			</ul>
-		</footer>
-	);
+  return (
+    <footer>
+      <Copyright dateTime={currentYear} author={author} />
+    </footer>
+  );
 }
