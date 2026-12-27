@@ -1,0 +1,5 @@
+### Healthcheck
+http://localhost:3000/health/
+
+### Version
+http://localhost:3000/version/

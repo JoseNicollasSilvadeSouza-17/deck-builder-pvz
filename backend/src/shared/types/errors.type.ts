@@ -1,0 +1,1 @@
+export type HandleError = Error | null;

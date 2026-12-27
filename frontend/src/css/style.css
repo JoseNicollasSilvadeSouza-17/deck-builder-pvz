@@ -1,0 +1,121 @@
+:root {
+	--font:
+		system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+		Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	max-width: 100%;
+	min-height: 100vh;
+	min-height: 100dvh;
+	font-family: var(--font);
+}
+
+body,
+#root {
+	hyphens: auto;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+}
+
+li {
+	list-style: none;
+}
+
+.app__deck {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 0.5rem;
+}
+
+@media screen and (min-width: 50rem) {
+	.app__deck {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+.app__item {
+	border: 0.25rem solid #000;
+	border-radius: 0.5rem;
+	padding: 0.25rem;
+}
+
+/* Themes */
+
+.app__item--appease {
+	border-color: #90ee90;
+}
+
+.app__item--winter {
+	border-color: #0ff;
+}
+
+.app__item--ail {
+	border-color: #800080;
+}
+
+.app__item--enlighten {
+	border-color: #ff0;
+}
+
+.footer__list {
+	display: flex;
+	gap: 0.5rem;
+}
+
+.footer__item--disc {
+	list-style: disc;
+	margin-left: 1.25rem;
+}
+
+
+.app {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.5rem;
+}
+
+.app__create {
+	display: flex;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.header__menu {
+	display: flex;
+	gap: 0.5rem;
+}
+
+.header__config {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.header__theme {
+	border: none;
+	border-radius: 50%;
+	padding: 0.5rem;
+}
+
+.header__separator {
+	width: 0.125rem;
+	background-color: red;
+	flex-shrink: 0;
+}

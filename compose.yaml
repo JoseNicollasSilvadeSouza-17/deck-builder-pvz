@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: JoseNicollas
+      POSTGRES_PASSWORD: "01234"
+      POSTGRES_DB: jnss
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgresql_db:/var/lib/postgresql/data
+
+volumes: 
+  postgresql_db:

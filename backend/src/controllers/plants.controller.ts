@@ -1,0 +1,59 @@
+import type { Request, Response } from "express";
+import PlantsRepository from "../repositories/plants.repositorie.js";
+import {
+	idCheckSchema,
+	nameCheckSchema,
+} from "../shared/schemas/attributes.schema.js";
+import type { PlantId } from "../shared/types/attributes.type.js";
+// import { getPlantsAttributeSchema } from "../shared/schema/dto.js";
+// import type { GetPlantsAttribute } from "../shared/types/DTO.js";
+
+const plantsRepository = new PlantsRepository();
+
+export default class PlantsController {
+	async getPlants(req: Request, res: Response) {
+		const plantsData = await plantsRepository.getAllPlants();
+
+		if (!plantsData) return res.sendStatus(404);
+
+		return res.json(plantsData);
+	}
+
+	// async getPlantsAttribute(req: Request, res: Response) {
+	// 	console.log(10)
+	// 	const attribute: GetPlantsAttribute = getPlantsAttributeSchema.parse(req.query);
+
+	// 	const plantsData = await plantsRepository.getPlantsByAttribute(attribute);
+
+	// 	if (!plantsData) return res.sendStatus(404);
+	// 	console.log(attribute);
+
+	// 	return res.json(plantsData);
+	// }
+
+	async getPlantsCount(req: Request, res: Response) {
+		const count = await plantsRepository.getPlantsCount();
+
+		if (count < 0) return res.sendStatus(404);
+
+		return res.json({ count });
+	}
+
+	async getPlantById(req: Request, res: Response) {
+		const id: PlantId = idCheckSchema.parse(req.params.id);
+		const plantData = await plantsRepository.getPlantById(id);
+
+		if (!plantData) return res.sendStatus(404);
+
+		return res.json(plantData);
+	}
+
+	async getPlantByName(req: Request, res: Response) {
+		const name = nameCheckSchema.parse(req.params.name);
+		const plantData = await plantsRepository.getPlantByName(name);
+
+		if (!plantData) return res.sendStatus(404);
+
+		return res.json(plantData);
+	}
+}

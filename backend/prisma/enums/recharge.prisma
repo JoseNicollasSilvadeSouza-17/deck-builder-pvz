@@ -1,0 +1,7 @@
+enum Recharge {
+	FAST
+	MEDIUM
+	SLOW
+	VERY_SLOW
+	RELATIVE
+}

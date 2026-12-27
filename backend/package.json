@@ -1,0 +1,47 @@
+{
+	"name": "backend",
+	"version": "0.0.1-alpha",
+	"description": "",
+	"main": "src/server.ts",
+	"scripts": {
+		"dev": "tsx watch src/server.ts",
+		"format": "prettier --write .",
+		"prisma-generate": "npx prisma generate",
+		"prisma-migrate-dev": "npx prisma migrate dev"
+	},
+	"type": "module",
+	"author": {
+		"name": "José Nícollas Silva de Souza",
+		"email": "josenicollassilvadesouza@gmail.com"
+	},
+	"license": "MIT",
+	"dependencies": {
+		"@prisma/adapter-pg": "^6.19.3",
+		"@dotenvx/dotenvx": "^2.38.2",
+		"@prisma/client": "^6.19.3",
+		"cors": "^2.8.6",
+		"express": "^5.3.0",
+		"helmet": "^9.0.0",
+		"morgan": "^1.12.1",
+		"pg": "^8.23.1",
+		"prisma": "^6.19.3",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@eslint/json": "^2.1.2",
+		"@eslint/markdown": "^9.0.0",
+		"@eslint/shell": "^0.2.0",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.6",
+		"@types/morgan": "^1.9.10",
+		"@types/node": "^26.6.12",
+		"@types/pg": "^8.23.1",
+		"eslint": "^10.17.0",
+		"globals": "^17.15.0",
+		"prettier": "^3.10.2",
+		"tsx": "^4.23.16",
+		"typescript": "^6.0.2",
+		"typescript-eslint": "^8.75.0"
+	}
+}

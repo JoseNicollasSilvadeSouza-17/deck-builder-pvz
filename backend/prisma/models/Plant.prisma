@@ -1,0 +1,12 @@
+model Plant {
+	id Int @id @default(autoincrement())
+	name String
+	description String @db.Text
+	skills String[]
+	cost Json
+	family Family[]
+	category Category[]
+	tags String[]
+	sizeTile Int? @db.SmallInt
+	recharge Recharge
+}
