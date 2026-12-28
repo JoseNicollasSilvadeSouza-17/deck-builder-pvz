@@ -133,3 +133,7 @@
 .app__title {
 	@apply text-2xl;
 }
+
+.app__list-decimal {
+	@apply list-decimal list-inside;
+}
