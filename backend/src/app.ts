@@ -9,7 +9,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 import cors from "cors";
 import type { HandleError } from "./shared/types/errors.type.js";
-import router from "./routes/plants.route.js";
+import routerPublic from "./routes/public.route.js";
 
 const app: Application = express();
 
@@ -26,7 +26,7 @@ app.get("/version", (req: Request, res: Response) => {
 	res.json({ version: "0.0.1-alpha" });
 });
 
-app.use("/api/v1/plants/", router);
+app.use("/api/v1/plants/", routerPublic);
 
 app.use((error: HandleError, req: Request, res: Response, next: NextFunction) => {
 	if (error instanceof ZodError) {

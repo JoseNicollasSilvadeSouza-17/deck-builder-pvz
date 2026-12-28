@@ -26,7 +26,7 @@ export default class PlantsRepository {
 				...(family && { family: { hasSome: family } }),
 				...(category && { category: { hasSome: category } }),
 				...(tags && { tags: { hasSome: tags } }),
-			}
+			},
 		});
 	}
 
@@ -42,7 +42,7 @@ export default class PlantsRepository {
 
 	async getPlantByName(name: string) {
 		return await prisma.plant.findFirst({
-			where: { name },
+			where: { name: { equals: name.trim(), mode: "insensitive" } },
 		});
 	}
 
