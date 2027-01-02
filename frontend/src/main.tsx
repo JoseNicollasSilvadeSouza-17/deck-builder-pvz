@@ -6,11 +6,11 @@ import App from "./App.tsx";
 import { ThemeProvider } from "@/components/theme-provider.tsx";
 
 createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <BrowserRouter>
-      <ThemeProvider>
-        <App />
-      </ThemeProvider>
-    </BrowserRouter>
-  </StrictMode>
+	<StrictMode>
+		<BrowserRouter>
+			<ThemeProvider defaultTheme="system">
+				<App />
+			</ThemeProvider>
+		</BrowserRouter>
+	</StrictMode>
 );
